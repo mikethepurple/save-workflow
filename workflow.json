@@ -1,0 +1,29 @@
+{
+  "name": "save",
+  "version": "1.0.0",
+  "displayName": "Save Progress",
+  "description": "Track multi-session work with persistent project plans. Adds /save setup (bootstrap plans for existing projects) and /save (capture session progress).",
+  "author": {
+    "name": "mikethepurple",
+    "github": "mikethepurple"
+  },
+  "category": "productivity",
+  "tags": ["planning", "progress-tracking", "multi-session", "project-management"],
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "save-setup",
+      "path": ".claude/skills/save-setup/SKILL.md",
+      "description": "Bootstrap project plans — discovers projects, asks about status, creates PLANS.md and per-project PLAN.md files"
+    },
+    {
+      "name": "save",
+      "path": ".claude/skills/save/SKILL.md",
+      "description": "Save end-of-session progress to plan files"
+    }
+  ],
+  "postInstall": {
+    "createDirs": [],
+    "message": "Save Progress installed! Run /save-setup to bootstrap plans for your existing projects, then /save at the end of each session."
+  }
+}
